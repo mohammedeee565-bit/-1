@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>كلية التربية – جامعة الأزهر الشريف</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo-container">
+    <div class="azhar-logo">الأزهر</div>
+    <div class="college-title">
+      كلية التربية
+      <span>جامعة الأزهر الشريف – فرع القاهرة (بنين)</span>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>كلية التربية</h1>
+  <p>مؤسسة تعليمية متخصصة في إعداد المعلمين وتأهيلهم تربويًا وأكاديميًا</p>
+  <div class="hero-buttons">
+    <a href="#" class="btn btn-primary" onclick="showAboutPage()">معلومات حول الكلية</a>
+    <a href="#" class="btn btn-primary" onclick="showDepartmentsPage()">أقسام الكلية</a>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- صفحة "عن الكلية" -->
+  <div id="aboutPage" class="about-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة</a>
+    <div class="about-header">
+      <h2> معلومات عن كلية التربية – جامعة الأزهر الشريف </h2>
+      <p>مؤسسة تعليمية رائدة في إعداد المعلمين وتأهيلهم تربويًّا وأكاديميًّا وفق الهوية الإسلامية.</p>
+    </div>
+
+    <div class="content-card">
+      <h3><i class="fas fa-map-marker-alt"></i> الموقع والعنوان</h3>
+      <ul>
+        <li><span class="item-text">الفرع الرئيسي (بنين): شارع مكرم عبيد، مدينة نصر، القاهرة.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">تتبع إداريًّا لـ جامعة الأزهر الشريف، إحدى أقدم الجامعات في العالم الإسلامي.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">تخدم الطلاب من جميع محافظات الجمهورية.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="content-card" style="margin-top:20px">
+      <h3><i class="fas fa-certificate"></i> الاعتماد الأكاديمي</h3>
+      <ul>
+        <li><span class="item-text">الكلية معتمدة رسميًّا من وزارة التعليم العالي المصرية.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">مشمولة تحت الاعتماد المؤسسي لهيئة ضمان جودة التعليم (NAQAAE).</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">شهاداتها معترف بها محليًّا ودوليًّا، خاصة في الدول العربية والإسلامية.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">تخضع برامجها لمعايير الجودة الوطنية في التعليم العالي.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="content-card" style="margin-top:20px">
+      <h3><i class="fas fa-building"></i> الهيكل الأكاديمي</h3>
+      <ul>
+        <li><span class="item-text">تضم الكلية 12 قسمًا علميًّا تغطي التخصصات الأدبية، العلمية، والتربوية.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">تشمل الأقسام: اللغات (العربية، الإنجليزية، الفرنسية)، العلوم، الرياضيات، التاريخ، الجغرافيا، علم النفس التربوي، الإدارة التربوية، التربية الخاصة، الدراسات الإسلامية، والمكتبات وتكنولوجيا التعليم.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">جميع البرامج تجمع بين التخصص الأكاديمي + التأهيل التربوي.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="content-card" style="margin-top:20px">
+      <h3><i class="fas fa-star"></i> مميزات الكلية</h3>
+      <ul>
+        <li><span class="item-text">دمج القيم الإسلامية في المناهج التربوية.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">تدريب عملي ميداني في مدارس حكومية وخاصة معتمدة.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">هيئة تدريس مؤهلة من حملة الدرجات العلمية العليا (ماجستير – دكتوراه).</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">بيئة تعليمية آمنة ومحفزة على الإبداع والتفكير النقدي.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">إمكانية استكمال الدراسات العليا (دبلوم – ماجستير – دكتوراه) في نفس التخصص.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+        <li><span class="item-text">أنشطة طلابية وثقافية ورياضية غنية.</span>
+          <div class="actions">
+            <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+            <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- === باقي الأقسام (نفس الهيكل بدون أزرار أسفل الكارت) === -->
+
+  <!-- اللغة العربية -->
+  <div id="arabic" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم اللغة العربية</h2>
+      <p>يهتم بدراسة اللغة العربية وآدابها وإعداد معلمين متخصصين في تدريسها.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-book"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">النحو والصرف وعلم الصرف.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">البلاغة (المعاني، البيان، البديع).</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">الأدب الجاهلي والإسلامي والأموي والعباسي.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">الأدب الحديث والمعاصر.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">النقد الأدبي القديم والحديث.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">النصوص الأدبية والنحوية.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">طرق تدريس اللغة العربية.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">فنون الكتابة والإنشاء.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الحكومية والخاصة.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">العمل في المعاهد الأزهرية.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">التدريس في مراكز تحفيظ القرآن.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">العمل كمحرر لغوي أو مدقق لغوي.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">التأليف والإعداد اللغوي في دور النشر.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">الإعلام (القراءة، الإعداد، التقديم).</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">الدراسات العليا في الأدب أو اللغة.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+          <li><span class="item-text">العمل في مجالات الثقافة والتراث.</span>
+            <div class="actions">
+              <button class="action-btn edit-btn" onclick="editItem(this)">✎</button>
+              <button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- English -->
+  <div id="english" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم اللغة الإنجليزية</h2>
+      <p>يُعد خريجين قادرين على تدريس اللغة الإنجليزية بمستوى عالٍ من الكفاءة.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-comments"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">قواعد اللغة الإنجليزية (Grammar).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">القراءة والفهم (Reading Comprehension).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الكتابة الأكاديمية والتعبير.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الاستماع والتحدث (Listening & Speaking).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الأدب الإنجليزي (كلاسيكي وحديث).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الترجمة من والى الإنجليزية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">النطق وفنون الكلام بالإنجليزية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس اللغة الإنجليزية كلغة ثانية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الدولية والخاصة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز اللغات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الترجمة الفورية والمكتوبة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في السياحة والضيافة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الشركات متعددة الجنسيات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإعلام والتقديم باللغة الإنجليزية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في الأدب أو اللغويات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التدريس في الجامعات بعد التأهيل.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- French -->
+  <div id="french" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-lef"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم اللغة الفرنسية</h2>
+      <p>يُعِدّ معلمين متخصصين في اللغة الفرنسية وآدابها وثقافتها.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-language"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">قواعد اللغة الفرنسية (Grammaire).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">المحادثة والتعبير الشفهي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">القراءة والنصوص الأدبية الفرنسية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الكتابة الرسمية والأكاديمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الأدب الفرنسي (من العصور الوسطى إلى العصر الحديث).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الثقافة والتاريخ الفرنسي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الترجمة من والى الفرنسية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس اللغة الفرنسية كلغة أجنبية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الفرنسية أو المدارس ثنائية اللغة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في السفارات والمنظمات الدولية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الترجمة في المؤتمرات والمناسبات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">السياحة (مرشد سياحي للسياح الفرنسيين).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الشركات الفرنسية العاملة في مصر.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإعلام (القراءة، الإعداد بالفرنسية).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في فرنسا أو الجامعات العربية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز الثقافة الفرنسية (مثل Alliance Française).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Math -->
+  <div id="math" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم الرياضيات</h2>
+      <p>يُعد خريجين قادرين على تدريس الرياضيات وفهم مبادئها المنطقية والتحليلية.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-calculator"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">الجبر الخطي والمجرد.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التفاضل والتكامل.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الهندسة التحليلية والفراغية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإحصاء والاحتمالات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">المعادلات التفاضلية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">المنطق الرياضي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس الرياضيات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">استخدام التكنولوجيا في تدريس الرياضيات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الثانوية والإعدادية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز الدعم التعليمي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التحليل الإحصائي في البنوك والشركات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">البرمجة وتحليل البيانات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التدريس في الكليات التطبيقية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في الرياضيات البحتة أو التطبيقية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مجالات الذكاء الاصطناعي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">إعداد الاختبارات والمناهج التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Science -->
+  <div id="science" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم العلوم</h2>
+      <p>يجمع بين الفيزياء، الكيمياء، الأحياء، ويعدهم لتدريس العلوم في المراحل الأساسية.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-flask"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">الفيزياء العامة (الميكانيكا، الكهرباء، الموجات).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الكيمياء العامة والعضوية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الأحياء (الخلية، الوراثة، البيئة).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الجيولوجيا وعلوم الأرض.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التجارب المعملية في العلوم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس العلوم بالأنشطة والاستكشاف.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">السلامة المخبرية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تكنولوجيا التعليم في العلوم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في مدارس التعليم الأساسي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في المختبرات التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإشراف على الأنشطة العلمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز العلوم والمتاحف.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التدريب على السلامة المهنية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في التخصصات العلمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">إعداد أدوات ووسائل تعليم العلوم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مجالات البيئة والتوعية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- History -->
+  <div id="history" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم التاريخ</h2>
+      <p>يُعِدّ باحثين ومعلمين في التاريخ الإسلامي والعربي والعالمي.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-landmark"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">التاريخ الإسلامي (الخلافة الراشدة، الأمويون، العباسيون).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التاريخ العربي الحديث والمعاصر.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التاريخ المصري القديم والحديث.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التاريخ الأوروبي والعالمي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">منهجية البحث التاريخي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الحضارات القديمة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الوثائق التاريخية وتحليلها.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس التاريخ بالخرائط والوثائق.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الثانوية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في المتاحف والآثار.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">البحث الأكاديمي في الجامعات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإعلام (البرامج التاريخية).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الكتابة التاريخية والتأليف.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإرشاد السياحي الثقافي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في التاريخ أو الآثار.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في المراكز البحثية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Geography -->
+  <div id="geography" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>قسم الجغرافيا</h2>
+      <p>يدرس الخصائص الطبيعية والبشرية للأرض وعلاقتها بالمجتمعات.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-globe"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">الجغرافيا الطبيعية (المناخ، التضاريس، الأنهار).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الجغرافيا البشرية (السكان، الحضر، الاقتصاد).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الخرائط وأنظمة المعلومات الجغرافية (GIS).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الجغرافيا السياسية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الجغرافيا الاقتصادية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الجغرافيا السياحية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التنمية المستدامة والبيئة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس الجغرافيا بالخرائط والمشاريع.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الثانوية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في هيئات التخطيط العمراني.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التحليل الجغرافي في الشركات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">السياحة والتنمية السياحية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في الدفاع المدني والتخطيط للطوارئ.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في الجغرافيا أو GIS.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإعلام (الخرائط التفاعلية).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">المنظمات البيئية الدولية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Psychology -->
+  <div id="psychology" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>علم النفس التربوي</h2>
+      <p>يدرس السلوك الإنساني في البيئة التعليمية ويساعد في تحسين التعلم.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-brain"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">نظريات التعلم (بياجيه، فيجوتسكي، سكينر).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">النمو النفسي والعقلي عند الأطفال.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">القياس والتقويم النفسي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإرشاد التربوي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">صعوبات التعلم والتعامل معها.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدافعية والانتباه في التعلم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الاختبارات النفسية وتحليلها.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الصحة النفسية في المدرسة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">أخصائي نفسي في المدارس.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">مرشد تربوي أو نفسي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز الدعم النفسي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التدريب على مهارات التعلم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في علم النفس.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز ذوي الاحتياجات الخاصة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تصميم برامج تطوير التفكير.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">البحث في سلوكيات التعلم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Administration -->
+  <div id="administration" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>الإدارة التربوية</h2>
+      <p>يُعد قادة تربويين لإدارة المؤسسات التعليمية بكفاءة.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-users-cog"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">مبادئ الإدارة التربوية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">القيادة المدرسية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التخطيط التربوي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإشراف التربوي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">اقتصاديات التعليم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العلاقات العامة في المؤسسات التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">نظم المعلومات الإدارية في التعليم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الجودة والاعتماد التربوي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">مدير مدرسة أو وكيل.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">مشرف تربوي في الإدارات التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">خبير تربوي في وزارة التعليم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">مستشار إداري في المؤسسات التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في هيئات ضمان الجودة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في الإدارة التربوية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تصميم السياسات التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">إدارة المشاريع التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Special -->
+  <div id="special" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>التربية الخاصة</h2>
+      <p>يُعِدّ معلمين متخصصين للتعامل مع الطلاب ذوي الاحتياجات الخاصة.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-heart"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">أنواع الإعاقات (سمعية، بصرية، ذهنية، جسدية).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التشخيص والتدخل المبكر.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">المناهج المعدلة لذوي الاحتياجات الخاصة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العلاج الوظيفي والتخاطب.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدمج التعليمي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الأساليب السلوكية والإيجابية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التكنولوجيا المساعدة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدعم النفسي للأسرة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">معلم تربية خاصة في المدارس الدامجة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">أخصائي تدخل مبكر.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في مراكز التوحد وصعوبات التعلم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التدريب على استخدام الأجهزة المساعدة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإشراف على برامج الدمج.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في التربية الخاصة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التأهيل المهني للأشخاص ذوي الإعاقة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الاستشارات الأسرية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Islamic -->
+  <div id="islamic" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>الدراسات الإسلامية</h2>
+      <p>يجمع بين العلوم الشرعية والتربية لإعداد معلمين في المواد الإسلامية.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-mosque"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">القرآن الكريم وعلومه (التجويد، التفسير).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الحديث الشريف وعلومه.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الفقه الإسلامي (المذاهب الأربعة).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العقيدة والتوحيد.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">السيرة النبوية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الأخلاق الإسلامية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تاريخ التشريع الإسلامي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">طرق تدريس المواد الإسلامية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">التدريس في المدارس الحكومية والخاصة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في المعاهد الأزهرية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإمامة والخطابة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في الدعوة الإسلامية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التأليف في المجالات الشرعية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإشراف الديني في المؤسسات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في الشريعة أو الدعوة.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الإعلام الديني الهادف.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Libraries -->
+  <div id="libraries" class="dept-page">
+    <a href="#" class="back-button" onclick="showDepartmentsPage()"><i class="fas fa-arrow-left"></i> العودة إلى الأقسام</a>
+    <div class="dept-header">
+      <h2>المكتبات وتكنولوجيا التعليم</h2>
+      <p>يُعِدّ متخصصين في إدارة المعرفة واستخدام التكنولوجيا في التعليم.</p>
+    </div>
+    <div class="dept-content">
+      <div class="content-card">
+        <h3><i class="fas fa-desktop"></i> ماذا يدرس الطالب؟</h3>
+        <ul>
+          <li><span class="item-text">إدارة المكتبات وتصنيف الكتب (ديوي).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تكنولوجيات التعليم الرقمي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تصميم الوسائط التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">التعليم الإلكتروني (E-Learning).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">البحث في قواعد البيانات الرقمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">أمن المعلومات وحماية المحتوى.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تصميم المواقع التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الذكاء الاصطناعي في التعليم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+      <div class="content-card">
+        <h3><i class="fas fa-briefcase"></i> مجالات العمل</h3>
+        <ul>
+          <li><span class="item-text">أمين مكتبة في المدارس أو الجامعات.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">مصمم محتوى رقمي تعليمي.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">مدرب على استخدام التكنولوجيا في الفصل.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">العمل في منصات التعليم الإلكتروني.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">تطوير التطبيقات التعليمية.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الدراسات العليا في تكنولوجيا التعليم.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">الاستشارات في التحول الرقمي للمدارس.</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+          <li><span class="item-text">إدارة أنظمة التعلم (LMS).</span><div class="actions"><button class="action-btn edit-btn" onclick="editItem(this)">✎</button><button class="action-btn delete-btn" onclick="deleteItem(this)">🗑</button></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- قائمة الأقسام الرئيسية -->
+  <div id="departmentsPage">
+    <h2 class="section-title">الأقسام العلمية</h2>
+    <div class="departments-grid">
+      <div class="dept-card" onclick="showDeptPage('arabic')">
+        <div class="dept-icon"><i class="fas fa-book"></i></div>
+        <h3>اللغة العربية</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('english')">
+        <div class="dept-icon"><i class="fas fa-language"></i></div>
+        <h3>اللغة الإنجليزية</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('french')">
+        <div class="dept-icon"><i class="fas fa-comments"></i></div>
+        <h3>اللغة الفرنسية</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('math')">
+        <div class="dept-icon"><i class="fas fa-calculator"></i></div>
+        <h3>الرياضيات</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('science')">
+        <div class="dept-icon"><i class="fas fa-flask"></i></div>
+        <h3>العلوم</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('history')">
+        <div class="dept-icon"><i class="fas fa-landmark"></i></div>
+        <h3>التاريخ</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('geography')">
+        <div class="dept-icon"><i class="fas fa-globe"></i></div>
+        <h3>الجغرافيا</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('psychology')">
+        <div class="dept-icon"><i class="fas fa-brain"></i></div>
+        <h3>علم النفس التربوي</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('administration')">
+        <div class="dept-icon"><i class="fas fa-users-cog"></i></div>
+        <h3>الإدارة التربوية</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('special')">
+        <div class="dept-icon"><i class="fas fa-heart"></i></div>
+        <h3>التربية الخاصة</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('islamic')">
+        <div class="dept-icon"><i class="fas fa-mosque"></i></div>
+        <h3>الدراسات الإسلامية</h3>
+      </div>
+      <div class="dept-card" onclick="showDeptPage('libraries')">
+        <div class="dept-icon"><i class="fas fa-desktop"></i></div>
+        <h3>المكتبات وتكنولوجيا التعليم</h3>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>عن الكلية</h3>
+      <ul>
+        <li>كلية التربية – جامعة الأزهر الشريف</li>
+        <li>فرع القاهرة – بنين</li>
+      </ul>
+    </div>
+  </div>
+  <div style="text-align:center; margin-bottom:10px; font-size:1.1rem; color:rgb(255, 255, 255);">المبرمج : محمد صبري عاشور</div>
+  <div class="copyright">( © 2026 جميع الحقوق محفوظة – كلية التربية، جامعة الأزهر الشريف )</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
